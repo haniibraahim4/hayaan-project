@@ -94,7 +94,7 @@ export default function Navbar() {
         </ul>
 
         <Link
-          to="/about"
+          to="/"
           className="hidden rounded-full bg-[#3925A5] px-6 py-2.5 font-['Plus_Jakarta_Sans'] text-sm font-semibold text-white transition hover:bg-[#A78BFA] md:inline-block"
         >
           Get Started

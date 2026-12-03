@@ -7,7 +7,7 @@ const STATUS = "Badanaa waa ay jawaabaan si degdeg ah";
 const GREETING = "Assalamu Alaikum! 👋";
 const TEXT =
   "Ma rabtaa website, app ama system cusub? Su'aalo ma ka qabtaa adeegyadeenna? Waxaan halkan u joognaa inaan ku caawinno!";
-const FIRST_MESSAGE = "Salaan Hayaan Web and Design, waxaan rabaa inaan wax ka ogaado adeegyadiinna.";
+const FIRST_MESSAGE = "Assalamu Alaikum Team Hayaan Web and Design. Waxaan rabaa inaan wax ka ogaado adeegyadiinna iyo qiimaha. Fadlan ii soo jawaab.";
 
 const WaIcon = ({ className }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
