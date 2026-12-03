@@ -57,13 +57,13 @@ export default function Home() {
               to="/contact"
               className="rounded-full bg-[#3925A5] px-7 py-3 font-['Plus_Jakarta_Sans'] font-semibold text-white transition hover:bg-[#A78BFA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3925A5]"
             >
-              La xiriir
+              Contact us
             </Link>
             <Link
               to="/about"
               className="rounded-full border border-[#3925A5] px-7 py-3 font-['Plus_Jakarta_Sans'] font-semibold text-[#3925A5] transition hover:bg-[#F5F3FF] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3925A5]"
             >
-              Naguabarso
+              About us
             </Link>
           </div>
         </div>

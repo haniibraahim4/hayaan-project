@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logo from "../assets/hayaan-logo-light-bg.svg";
+
 import { CONTACT } from "../contactInfo";
 
 const useful = [
