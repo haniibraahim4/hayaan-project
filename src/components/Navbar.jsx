@@ -5,17 +5,7 @@ import logo from "../assets/hayaan-logo-light-bg.svg";
 const links = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
-  {
-    to: "/services",
-    label: "Services",
-    children: [
-      { to: "/services/website", label: "Website" },
-      { to: "/services/mobile-app", label: "Mobile App" },
-      { to: "/services/systems", label: "Systems" },
-      { to: "/services/ui-ux", label: "UI/UX Design" },
-      { to: "/services/branding", label: "Brand & Logo" },
-    ],
-  },
+  { to: "/#services", label: "Services" },
   { to: "/portfolio", label: "Portfolio" },
   { to: "/team", label: "Team" },
   { to: "/contact", label: "Contact" },
@@ -67,7 +57,9 @@ export default function Navbar() {
                   to={l.to}
                   className={() =>
                     `flex items-center gap-1 font-['Plus_Jakarta_Sans'] text-sm font-semibold transition hover:text-[#A78BFA] ${
-                      pathname.startsWith(l.to) ? "text-[#3925A5]" : "text-[#111827]"
+                      pathname.startsWith(l.to)
+                        ? "text-[#3925A5]"
+                        : "text-[#111827]"
                     }`
                   }
                 >
@@ -97,7 +89,7 @@ export default function Navbar() {
                   {l.label}
                 </NavLink>
               </li>
-            )
+            ),
           )}
         </ul>
 
@@ -115,8 +107,20 @@ export default function Navbar() {
           aria-label="Toggle menu"
           aria-expanded={open}
         >
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-            {open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
+          <svg
+            width="26"
+            height="26"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+          >
+            {open ? (
+              <path d="M6 6l12 12M18 6L6 18" />
+            ) : (
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            )}
           </svg>
         </button>
       </nav>
@@ -159,14 +163,16 @@ export default function Navbar() {
                   onClick={close}
                   className={({ isActive }) =>
                     `block rounded-lg px-3 py-2 font-['Plus_Jakarta_Sans'] font-semibold ${
-                      isActive ? "bg-[#F5F3FF] text-[#3925A5]" : "text-[#111827]"
+                      isActive
+                        ? "bg-[#F5F3FF] text-[#3925A5]"
+                        : "text-[#111827]"
                     }`
                   }
                 >
                   {l.label}
                 </NavLink>
               </li>
-            )
+            ),
           )}
           <li className="pt-2">
             <Link

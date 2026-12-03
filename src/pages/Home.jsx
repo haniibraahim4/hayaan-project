@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-
+import Services from "./Services";
 /* Midabada brand-ka (HAYAAN guide)
    Deep Purple #24134D | Royal Purple #3925A5 | Navy #111827
    Light Purple #A78BFA | Soft BG #F5F3FF | White #FFFFFF */
@@ -15,12 +15,17 @@ const bubbles = [
 
 function Orbit() {
   return (
-    <div className="relative mx-auto aspect-square w-full max-w-[440px]" aria-hidden="true">
+    <div
+      className="relative mx-auto aspect-square w-full max-w-[440px]"
+      aria-hidden="true"
+    >
       <div className="absolute inset-[16%] rounded-full bg-[#A78BFA]/40 blur-3xl" />
       <div className="absolute inset-[6%] rounded-full border border-[#A78BFA]" />
       <div className="absolute inset-[22%] rounded-full border border-[#3925A5]/25" />
       <div className="absolute inset-[34%] flex items-center justify-center rounded-full bg-gradient-to-br from-[#A78BFA] to-[#3925A5] shadow-[0_20px_50px_rgba(57,37,165,0.35)]">
-        <span className="font-['Poppins'] text-4xl font-bold text-white">H</span>
+        <span className="font-['Poppins'] text-4xl font-bold text-white">
+          H
+        </span>
       </div>
       {bubbles.map(([label, pos]) => (
         <div
@@ -44,7 +49,8 @@ export default function Home() {
           </h1>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#111827]/80">
             Hayaan Web and Design waa koox yar oo xirfad leh. Waxaan kuu dhisnaa
-            website, apps iyo nidaamyo casri ah, oo ku siinaya muuqaal xirfad leh.
+            website, apps iyo nidaamyo casri ah, oo ku siinaya muuqaal xirfad
+            leh.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
@@ -63,6 +69,7 @@ export default function Home() {
         </div>
         <Orbit />
       </section>
+      <Services />
     </main>
   );
 }
