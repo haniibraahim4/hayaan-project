@@ -5,7 +5,7 @@ import logo from "../assets/hayaan-logo-light-bg.svg";
 const links = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
-  { to: "/#services", label: "Services" },
+  { to: "/services", label: "Services" },
   { to: "/portfolio", label: "Portfolio" },
   { to: "/team", label: "Our Team" },
   { to: "/contact", label: "Contact" },

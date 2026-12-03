@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight, CircleCheck } from "lucide-react";
-import { services } from "../pages/Services";
+import { services } from "../pages/Services.jsx";
+
 
 function ServiceImage({ src, alt, Icon }) {
   const [failed, setFailed] = useState(false);
@@ -150,6 +151,7 @@ export default function ServiceDetail() {
           ))}
         </div>
       </div>
+       
     </main>
   );
 }

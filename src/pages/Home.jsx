@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import Services from "./Services";
+
 /* Midabada brand-ka (HAYAAN guide)
    Deep Purple #24134D | Royal Purple #3925A5 | Navy #111827
    Light Purple #A78BFA | Soft BG #F5F3FF | White #FFFFFF */
@@ -24,7 +24,7 @@ function Orbit() {
       <div className="absolute inset-[22%] rounded-full border border-[#3925A5]/25" />
       <div className="absolute inset-[34%] flex items-center justify-center rounded-full bg-gradient-to-br from-[#A78BFA] to-[#3925A5] shadow-[0_20px_50px_rgba(57,37,165,0.35)]">
         <span className="font-['Poppins'] text-4xl font-bold text-white">
-          H
+          
         </span>
       </div>
       {bubbles.map(([label, pos]) => (
@@ -69,7 +69,7 @@ export default function Home() {
         </div>
         <Orbit />
       </section>
-      <Services />
+    
     </main>
   );
 }

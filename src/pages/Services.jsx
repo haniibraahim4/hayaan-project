@@ -136,17 +136,16 @@ export default function Services() {
     <section
       ref={ref}
       id="services"
-      className="scroll-mt-20 bg-[#F5F3FF] px-6 py-20 font-['Inter'] text-[#111827]"
+      className="min-h-screen bg-[#F5F3FF] px-6 pb-20 pt-36 font-['Inter'] text-[#111827]"
     >
       <div className="mx-auto max-w-[1280px]">
         {/* Heading */}
         <div
           className={`mx-auto mb-14 max-w-2xl text-center transition-all duration-700 motion-reduce:transition-none motion-reduce:transform-none ${reveal}`}
         >
-          <h2 className="mb-3 mt-0 font-['Poppins'] text-4xl font-bold leading-tight text-[#111827]"></h2>
-          <h2 className="mb-3 mt-4 font-['Poppins'] text-4xl font-bold leading-tight text-[#111827]">
+          <h1 className="mb-3 font-['Poppins'] text-4xl font-bold leading-tight text-[#111827]">
             Check Our <span className="text-[#3925A5]">Services</span>
-          </h2>
+          </h1>
           <p className="leading-relaxed text-[#111827]/70">
             Four services, one team. We design it, build it and keep it running.
           </p>
@@ -177,9 +176,9 @@ export default function Services() {
                   <Icon size={24} />
                 </div>
 
-                <h3 className="mb-2 mt-5 font-['Poppins'] text-xl font-semibold text-white">
+                <h2 className="mb-2 mt-5 font-['Poppins'] text-xl font-semibold text-white">
                   {title}
-                </h3>
+                </h2>
                 <p className="text-sm leading-relaxed text-[#F5F3FF]/70">
                   {description}
                 </p>
