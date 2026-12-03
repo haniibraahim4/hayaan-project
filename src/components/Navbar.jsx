@@ -17,7 +17,7 @@ const links = [
     ],
   },
   { to: "/portfolio", label: "Portfolio" },
-  { to: "/team", label: "Team" },
+  { to: "/team", label: "Our Team" },
   { to: "/contact", label: "Contact" },
 ];
 
