@@ -1,4 +1,3 @@
-
 export const TEAM = [
   {
     name: "Farhia Dahir Mohamed",
